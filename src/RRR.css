@@ -1,0 +1,46 @@
+/* 1. Define the Heartbeat animation */
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+        /* Slightly larger */
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* 2. Apply to the image when the parent box is hovered */
+.box:hover .img1 {
+    /* - heartbeat: the name of our keyframes
+     - 0.8s: how long one "beat" takes
+     - ease-in-out: smooth acceleration/deceleration
+     - infinite: keeps it beating as long as the mouse is there
+  */
+    animation: heartbeat 0.8s ease-in-out infinite;
+}
+
+
+@keyframes Rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.box3:hover .img3 {
+    /* Changed 'ease-in-out' to 'linear' for a constant spin */
+    /* Increased duration to 2s for a smoother, less aggressive look */
+    animation: Rotate 2s linear infinite; 
+}
+
+.img3 {
+    display: inline-block; /* Ensures the rotation axis is centered */
+    transform-origin: center; /* Makes sure it spins around its own middle */
+}

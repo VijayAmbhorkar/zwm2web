@@ -1,0 +1,43 @@
+.bg-img {
+    background-image: url('./imgs/SustainableInsights/bgImg.jpg');
+
+}
+
+.main-section {
+    height: 100%;
+    background-attachment: fixed;
+    background-image: url('./imgs/SustainableInsights/bgImg.jpg');
+    background-size: cover;
+    position: relative;
+}
+
+.dark-div {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0%;
+    top: 0%;
+    background-color: rgb(87, 81, 81);
+    opacity: 0.5;
+}
+
+.white-text-shadow {
+    text-shadow: 5px 0px 5px white,
+        0px -5px 5px white,
+        -5px 5px 5px white;
+}
+
+.read-more-hover-text:hover {
+    color: white;
+    background-color: #025E30;
+}
+
+.read-more-hover-span {
+    color: white;
+    background-color: #025E30;
+}
+
+.read-more-hover-text:hover .read-more-hover-span {
+    color: #025E30;
+    background-color: white;
+}

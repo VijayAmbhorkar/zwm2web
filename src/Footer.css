@@ -1,0 +1,13 @@
+.footer-main-section {
+    background-image: linear-gradient(0deg, rgb(41, 122, 6, 0.9), rgb(106, 190, 82, 0.9));
+}
+
+.res-fontSize {
+    font-size: 14px;
+}
+
+@media (max-width: 400px) {
+    .res-fontSize {
+        font-size: 12px;
+    }
+}

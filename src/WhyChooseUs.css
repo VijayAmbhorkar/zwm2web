@@ -1,0 +1,31 @@
+.one:hover .two {
+    background-color: aliceblue !important;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+.one:hover .three {
+    background-color: aliceblue !important;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+}
+
+
+.two,
+.three,
+.four {
+    transition-duration: 0.5s;
+}
+
+.one:hover .four {
+    color: #016533;
+}
+
+.one {
+    color: white;
+    box-shadow: 0px 0px 1px #000;
+}
+
+.contact:hover{
+    color: #016533;
+}

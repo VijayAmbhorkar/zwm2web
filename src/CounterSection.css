@@ -1,0 +1,22 @@
+.main {
+    /* Image ke upar black overlay lagane ke liye linear-gradient use karein */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                      url('./imgs/volanteer.mp4');
+                      
+    
+    /* Background properties */
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    /* Content styling */
+}
+
+.Box{
+    transition-duration: 0.5s;
+}
+
+.Box:hover{
+    box-shadow: 0px 0px 15px white;
+}

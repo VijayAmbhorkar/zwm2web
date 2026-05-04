@@ -1,0 +1,78 @@
+.slider-container {
+  width: 100%;
+  text-align: center;
+  /* border: 1px solid red; */
+  padding: 0%;
+  justify-content: center;
+}
+
+.slider-container .slick-slide>div {
+  /* border: 1px solid red; */
+  margin: 0 10px;
+  /* Slides ke beech gap dene ke liye */
+  background: #f9f9f9;
+  padding: 20px;
+}
+
+/* Media query for mobile view below 557px */
+@media (max-width: 557px) {
+
+  /* Slider container ko extra bottom space dena zaroori hai buttons ke liye */
+  /* #one {
+    padding-bottom: 60px !important;
+    position: relative;
+  } */
+
+
+  /* Dono buttons ki default settings reset karein */
+  .slider-container .slick-prev,
+  .slider-container .slick-next {
+    top: 105%;
+    /* Default top positioning hatayein */
+    bottom: 10px;
+    /* Container ke bottom se 10px upar */
+    transform: none;
+    /* Vertical center wala transform hatayein */
+  }
+
+  /* Prev button (Black) ko position karein */
+  .slider-container .slick-prev {
+    left: auto;
+    /* Default left side hatayein */
+    right: 70px;
+    /* Next button ke left mein dikhega */
+  }
+
+  /* Next button (Red) ko position karein */
+  .slider-container .slick-next {
+    right: 20px;
+    /* Ekdam right corner mein */
+  }
+}
+
+@media (max-width: 557px) {
+  .img-height {
+    height: 300px;
+  }
+}
+
+.img-height {
+  height: 400px !important;
+}
+
+/* 1. Active dot (jo slide screen par hai) uska color green karne ke liye */
+.slider-container .slick-dots li.slick-active button:before {
+    color: rgb(9, 202, 9) !important;
+    opacity: 1;
+}
+
+/* 2. Baaki sabhi dots (inactive) ka color change karne ke liye */
+.slider-container .slick-dots li button:before {
+    color: #5c605c !important; /* Light green ya gray jo aapko thik lage */
+    opacity: 0.5;
+}
+
+/* 3. Dots ka size thoda bada karne ke liye (Optional) */
+.slider-container .slick-dots li button:before {
+    font-size: px;
+}

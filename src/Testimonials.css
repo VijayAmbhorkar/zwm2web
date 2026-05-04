@@ -1,0 +1,92 @@
+.mySwiperTestimonial {
+    width: 90%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    /* border: 1px solid red; */
+    color: white !important;
+}
+
+
+
+.swiper-slide-Testimonial {
+    background-position: center;
+    background-size: cover;
+    width: 350px !important;
+    /* border: 1px solid red; */
+    height: 350px !important;
+}
+
+
+@media (max-width: 900px) {
+    .text-size {
+        font-size: 16px !important;
+        padding: 25px 10px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .swiper-slide-Testimonial {
+        background-position: center;
+        background-size: cover;
+        width: 250px !important;
+        /* border: 1px solid red; */
+        height: 300px !important;
+    }
+
+    .text-size {
+        font-size: 12px !important;
+        padding: 5px 0px;
+    }
+
+    .testimonial-card-name {
+        font-size: 12px !important;
+    }
+
+
+    .testimonial-card-post {
+        font-size: 8px !important;
+    }
+
+    
+
+}
+
+.text-size {
+    padding: 0px 10px;
+}
+
+
+
+.swiper-slide-Testimonial img {
+    width: 100%;
+    height: 100%;
+    /* object-fit: cover; */
+}
+
+
+.testimonial-div {
+    height: 100%;
+    width: 100%;
+    /* 1. RGBA use karke transparency di (0.6 matlab 60% opacity) */
+    background-image: linear-gradient(0deg, rgb(41, 122, 6, 0.9), rgb(106, 190, 82, 0.9));
+    border-radius: 25px;
+
+    /* 3. Border aur shadow (optional, glass look ko enhance karne ke liye) */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Active dot ka color change karne ke liye */
+.mySwiperTestimonial .swiper-pagination-bullet-active {
+    background-color: rgb(28, 208, 28) !important;
+}
+
+/* Baaki dots (inactive) ka color change karne ke liye (Optional) */
+.mySwiperTestimonial .swiper-pagination-bullet {
+    background-color: #ccc; /* Inactive dots color */
+    opacity: 1;
+}
